@@ -1,0 +1,74 @@
+.blocks {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.block {
+    text-align: center;
+    margin: 30px;
+}
+
+body {
+    font-family: 'Montserrat', 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #293133;
+    color: white;
+}
+
+h2 {
+    text-align: center;
+}
+
+.header {
+    height: 70px;
+    background-color: white;
+    margin-bottom: 15px;
+}
+
+.footer {
+    height: 30px;
+    color: black;
+    background-color: white;
+    padding-left: 10px;
+    flex-shrink: 0;
+}
+
+.div_pets {
+    display: flex;
+    justify-content: center;
+}
+
+.pet_choice {
+    text-align: center;
+    margin: 30px;
+}
+
+.button-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    border: 1px solid #0056b3;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button-link:hover {
+    background-color: #0056b3;
+}
+
+p {
+    text-align: center;
+    margin-top: 50px;
+    font-weight: 500;
+}
+
+.final-image {
+
+    text-align: center;
+    margin: 30px;
+}

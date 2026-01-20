@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Fill out the form
+{% endblock %}
+
+{% block content %}
+<h2>Thank you! Soon we'll contact you to discuss the details</h2>
+
+<div class="final-image">
+  <img src="../static/images/final.jfif" alt="cats and dogs" height="500px">
+  <br><br>
+  <a href="{{ url_for('main_page') }}" class="button-link">Choose one more friend!</a>
+</div>
+
+
+{% endblock %}

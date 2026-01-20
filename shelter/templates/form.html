@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Fill out the form
+{% endblock %}
+
+{% block content %}
+<h2>Fill out the form, and we'll contact you</h2>
+<form action="" method="post">
+  {{ form.hidden_tag() }}
+  <p>
+    {{form.pet.label}} <br>
+    {{form.pet(size=30)}}
+  </p>
+  <p>
+    {{form.name.label}} <br>
+    {{form.name(size=30)}}
+  </p>
+  <p>
+    {{form.phone.label}} <br>
+    {{form.phone(size=30)}}
+  </p>
+  <p>
+    {{form.email.label}} <br>
+    {{form.email(size=30)}}
+  </p>
+  <p>
+    {{form.submit()}}
+  </p>
+</form>
+{% endblock %}

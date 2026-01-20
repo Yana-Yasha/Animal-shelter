@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Home page
+{% endblock %}
+
+{% block content %}
+<p>Hello! This is an animal shelter. We hope you'll find a new friend here. Do you prefer cats of dogs?</p>
+
+<div class="div_pets">
+    <div class="pet_choice">
+      <img src="../static/images/cats.png" alt="cats" height="300px">
+      <br><br>
+      <a href="{{ url_for('cats_page') }}" class="button-link">Cats</a>
+    </div>
+    <div class="pet_choice">
+      <img src="../static/images/dogs.png" alt="dogs" height="300px">
+      <br><br>
+      <a href="{{ url_for('dogs_page') }}" class="button-link">Dogs</a>
+    </div>
+</div>
+
+{% endblock %}

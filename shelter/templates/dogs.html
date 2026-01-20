@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Cats
+{% endblock %}
+
+{% block content %}
+<h2>Dogs</h2>
+
+<div class="blocks">
+    {% for dog in dogs %}
+    <div class="block">
+        <img src="{{ url_for('static', filename=dog.pic) }}" alt="dog_picture" height="300px">
+        <br>
+        <b>{{dog.name}}</b> ({{dog.age}}, {{dog.gender}})
+        <br>
+        <a href="{{ url_for('form_page') }}" class="button-link">I'm interested in adopting</a>
+        <br>
+    </div>
+    {% endfor %}
+</div>
+
+
+
+{% endblock %}
